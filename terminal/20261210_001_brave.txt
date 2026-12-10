@@ -1,0 +1,45 @@
+arthur@arthur-Latitude-3540:~/Downloads$ curl -fsS https://dl.brave.com/install.sh | sh
+Installing Brave Browser (release)
++ curl -fsS https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg
++ sudo install -DTm644 /dev/stdin /usr/share/keyrings/brave-browser-archive-keyring.gpg
+[sudo: authenticate] Password:         
++ curl -fsS https://brave-browser-apt-release.s3.brave.com/brave-browser.sources
++ sudo install -DTm644 /dev/stdin /etc/apt/sources.list.d/brave-browser-release.sources
++ sudo rm -f /etc/apt/sources.list.d/brave-browser-release.list
++ sudo apt-get update
+Hit:1 https://brave-browser-apt-release.s3.brave.com stable InRelease
+Get:2 https://brave-browser-apt-release.s3.brave.com stable/main arm64 Packages [43.0 kB]                                                                                                                                                    
+Hit:3 https://deb.nodesource.com/node_24.x nodistro InRelease                                                                                                                                                                     
+Hit:4 https://packages.microsoft.com/repos/code stable InRelease                                                                                                                             
+Hit:5 https://dl.google.com/linux/chrome-stable/deb stable InRelease                                                                                               
+Hit:6 http://archive.ubuntu.com/ubuntu resolute InRelease                                                
+Hit:7 http://security.ubuntu.com/ubuntu resolute-security InRelease                
+Get:8 http://archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Hit:9 http://archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:10 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [988 kB]
+Get:11 http://archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [220 kB]
+Get:12 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [474 kB]                                                                                                                                                    
+Get:13 http://archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [160 kB]                                                                                                                                                    
+Fetched 2,023 kB in 8s (267 kB/s)                                                                                                                                                                                                            
+Reading package lists... Done
++ sudo apt-get install -y brave-browser
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Solving dependencies... Done
+The following packages will be upgraded:
+  brave-browser
+1 upgraded, 0 newly installed, 0 to remove and 270 not upgraded.
+Need to get 161 MB of archives.
+After this operation, 27.8 MB of additional disk space will be used.
+Get:1 https://brave-browser-apt-release.s3.brave.com stable/main amd64 brave-browser amd64 1.101.63 [161 MB]
+Fetched 161 MB in 7s (23.7 MB/s)                                                                                                                                                                                                             
+(Reading database… 267457 files and directories currently installed.)
+Preparing to unpack …/brave-browser_1.101.63_amd64.deb…
+Unpacking brave-browser (1.101.63) over (1.95.104)…
+Setting up brave-browser (1.101.63)…
+Processing triggers for gnome-menus (3.38.1-1ubuntu1)…
+Processing triggers for man-db (2.13.1-1build1)…
+Processing triggers for desktop-file-utils (0.28-1build1)…
+Installation complete! Start Brave Browser by typing: brave-browser
+arthur@arthur-Latitude-3540:~/Downloads$
