@@ -1,0 +1,39 @@
+arthur@arthur-Latitude-3540:/run/media/arthur/16f35587-adb2-4d60-a70a-d79b1401cf7b/_projetos/windows_setup/sh$ sudo apt update && sudo apt install -y lm-sensors
+[sudo: authenticate] Password:         
+Hit:1 https://deb.nodesource.com/node_24.x nodistro InRelease
+Hit:2 https://brave-browser-apt-release.s3.brave.com stable InRelease                                                                                                                                                   
+Hit:3 https://packages.microsoft.com/repos/code stable InRelease                                                                                                                                                        
+Hit:4 https://dl.google.com/linux/chrome-stable/deb stable InRelease                                                          
+Get:5 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]                            
+Hit:6 http://archive.ubuntu.com/ubuntu resolute InRelease                         
+Get:7 http://archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [828 kB]
+Hit:9 http://archive.ubuntu.com/ubuntu resolute-backports InRelease
+Get:10 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [988 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [181 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [286 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [103 kB]      
+Get:14 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [474 kB]        
+Fetched 3,135 kB in 5s (633 kB/s)  
+277 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Installing:                     
+  lm-sensors
+
+Suggested packages:
+  fancontrol  i2c-tools  read-edid
+
+Summary:
+  Upgrading: 0, Installing: 1, Removing: 0, Not Upgrading: 277
+  Download size: 92.7 kB
+  Space needed: 399 kB / 61.2 GB available
+
+Get:1 http://archive.ubuntu.com/ubuntu resolute/universe amd64 lm-sensors amd64 1:3.6.2-2build1 [92.7 kB]
+Fetched 92.7 kB in 2s (53.0 kB/s)                   
+Selecting previously unselected package lm-sensors.
+(Reading database… 267658 files and directories currently installed.)
+Preparing to unpack …/lm-sensors_1%3a3.6.2-2build1_amd64.deb…
+Unpacking lm-sensors (1:3.6.2-2build1)…
+Setting up lm-sensors (1:3.6.2-2build1)…
+Created symlink '/etc/systemd/system/multi-user.target.wants/lm-sensors.service' → '/usr/lib/systemd/system/lm-sensors.service'.
+Processing triggers for man-db (2.13.1-1build1)…
+arthur@arthur-Latitude-3540:/run/media/arthur/16f35587-adb2-4d60-a70a-d79b1401cf7b/_projetos/windows_setup/sh$
